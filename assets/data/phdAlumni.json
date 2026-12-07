@@ -1,4 +1,11 @@
 [
+    {
+    "name": "Dr. Bhargavi Chaudhary",
+    "thesis": "On the Design of Positive Observers and Event-triggered Controller for Positive Systems",
+    "supervisor": "Prof. indra Narayan Kar and Prof Subashish Dutta",
+    "year": "2026",
+    "avatar": "assets/img/scholars/bhargaviNew.jpg"
+  },
   {
     "name": "Dr. Soutrik Bandyopadhyay",
     "thesis": "Lagrangian Methods for Learning-Based Constrained Optimal Control",
@@ -22,7 +29,7 @@
     "thesis": "Constrained Adaptive Control of Uncertain Systems",
     "supervisor": "Prof. Shubhendu Bhasin",
     "year": "2026",
-    "current": "Postdoctoral Fellow at IISc, Bangalore, India",
+    "current": "Postdoctoral Fellow at KAUST, Saudi Arabia",
 	"website": "https://poulomeeghosh.in",
     "avatar": "assets/img/scholars/poulomee_new.jpg"    
   },
